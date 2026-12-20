@@ -1,0 +1,10 @@
+{
+  "description": "Explore a creative digital journal for reading stories, collecting inspiration, showcasing projects, and sharing a personal creative journey.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
